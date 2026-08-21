@@ -1,0 +1,6 @@
+{
+  "name": "Ayesha Siddiqa Mosque",
+  "description": "Official portal for Ayesha Siddiqa Mosque featuring real-time prayer and Iqamah schedules, donations, Zakat calculator, Madrasah admissions, community services, and Islamic resources.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
